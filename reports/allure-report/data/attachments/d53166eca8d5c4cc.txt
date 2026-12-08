@@ -1,0 +1,56 @@
+2026-09-06 17:09:36 | INFO | api_logger | ========== API REQUEST ==========
+2026-09-06 17:09:36 | INFO | api_logger | Method : POST
+2026-09-06 17:09:36 | INFO | api_logger | URL    : https://restful-booker.herokuapp.com/booking
+2026-09-06 17:09:36 | INFO | api_logger | Headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}
+2026-09-06 17:09:36 | INFO | api_logger | Body   : {
+  "firstname": "Colleen",
+  "lastname": "Mendoza",
+  "totalprice": 985,
+  "depositpaid": false,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+2026-09-06 17:09:37 | INFO | api_logger | ========== API RESPONSE ==========
+2026-09-06 17:09:37 | INFO | api_logger | Status       : 200
+2026-09-06 17:09:37 | INFO | api_logger | Response Time: 1.296 sec
+2026-09-06 17:09:37 | INFO | api_logger | URL          : https://restful-booker.herokuapp.com/booking
+2026-09-06 17:09:37 | INFO | api_logger | Headers      : {'Content-Length': '204', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:39:37 GMT', 'Etag': 'W/"cc-/QgF7XZiMd/dzXc/wB9QLiXQZSc"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=SVoya8tjCH0vVPa1oDnvX%2FjDeJqSYtgBrvigz%2FNHlG4%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694777"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=SVoya8tjCH0vVPa1oDnvX%2FjDeJqSYtgBrvigz%2FNHlG4%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694777"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+2026-09-06 17:09:37 | INFO | api_logger | Body         : {
+  "bookingid": 4645,
+  "booking": {
+    "firstname": "Colleen",
+    "lastname": "Mendoza",
+    "totalprice": 985,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2026-09-11",
+      "checkout": "2026-09-16"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
+2026-09-06 17:09:37 | INFO | api_logger | ==================================
+2026-09-06 17:09:37 | INFO | api_logger | ========== API REQUEST ==========
+2026-09-06 17:09:37 | INFO | api_logger | Method : GET
+2026-09-06 17:09:37 | INFO | api_logger | URL    : https://restful-booker.herokuapp.com/booking/4645
+2026-09-06 17:09:37 | INFO | api_logger | Headers: {'Accept': 'application/json'}
+2026-09-06 17:09:38 | INFO | api_logger | ========== API RESPONSE ==========
+2026-09-06 17:09:38 | INFO | api_logger | Status       : 200
+2026-09-06 17:09:38 | INFO | api_logger | Response Time: 0.291 sec
+2026-09-06 17:09:38 | INFO | api_logger | URL          : https://restful-booker.herokuapp.com/booking/4645
+2026-09-06 17:09:38 | INFO | api_logger | Headers      : {'Content-Length': '175', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:39:38 GMT', 'Etag': 'W/"af-KMU+CngTeLpPEkGaTpj92u7cMeM"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=TcUWdnVm93JMnVqT%2B57TFUq7%2B0I%2FJ1oFAsFdI1RMa5M%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694778"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=TcUWdnVm93JMnVqT%2B57TFUq7%2B0I%2FJ1oFAsFdI1RMa5M%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694778"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+2026-09-06 17:09:38 | INFO | api_logger | Body         : {
+  "firstname": "Colleen",
+  "lastname": "Mendoza",
+  "totalprice": 985,
+  "depositpaid": false,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+2026-09-06 17:09:38 | INFO | api_logger | ==================================

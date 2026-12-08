@@ -1,0 +1,105 @@
+from utils.schema_validator import SchemaValidator
+
+
+def test_get_booking_schema(booking_api):
+
+    response = booking_api.get_booking(1)
+
+    assert response.status_code == 200
+
+    SchemaValidator.validate(
+        response,
+        "booking_response_schema.json"
+    )
+
+#==================== Create Booking ===============================================
+from data.booking_data import valid_booking
+from utils.schema_validator import SchemaValidator
+
+
+def test_create_booking_schema(booking_api):
+
+    payload = valid_booking()
+
+    response = booking_api.create_booking(
+        payload
+    )
+
+    assert response.status_code == 200
+
+    SchemaValidator.validate(
+        response,
+        "create_booking_schema.json"
+    )
+
+
+#========================= Get Booking IDs========================================
+from utils.schema_validator import SchemaValidator
+
+
+def test_booking_list_schema(booking_api):
+
+    response = booking_api.get_booking_ids()
+
+    assert response.status_code == 200
+
+    SchemaValidator.validate(
+        response,
+        "booking_list_schema.json"
+    )
+
+#============================= Final Schema Architecture ===========================
+schemas/
+│
+├── __init__.py
+│
+├── definitions.json
+│       │
+│       ├── Booking
+│       ├── BookingDates
+│       ├── BookingId
+│       └── BookingIdObject
+│
+├── auth_schema.json
+│       │
+│       └── token
+│
+├── create_booking_schema.json
+│       │
+│       ├── bookingid ───────► BookingId
+│       │
+│       └── booking ─────────► Booking
+│
+├── booking_response_schema.json
+│       │
+│       └── Booking ──────────► definitions.json
+│
+└── booking_list_schema.json
+        │
+        └── BookingIdObject ─► definitions.json    
+
+
+---------------------------------------------------------------------------------------------
+===================================================================================================
+
+
+pytest tests\auth\test_auth_positive.py::test_create_auth_token -v
+
+=======================================================================================================
+
+Get-ChildItem schemas -Filter *.json |                            
+>> Select-Object Name
+
+===================================================================================================
+
+set LOG_LEVEL=DEBUG                                               
+>> pytest -v         
+
+==============================================================================================
+Allure Report
+
+1.  pytest -v --alluredir=allure-results 
+2.  allure generate allure-results -o reports/allure-report --clean 
+3.  allure open reports/allure-report                                                           
+                      
+===============================================================================================                      

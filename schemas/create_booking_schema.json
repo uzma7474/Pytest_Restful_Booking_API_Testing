@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://restful-booker.herokuapp.com/schemas/create_booking_schema.json",
+  "title": "Create Booking Response",
+  "type": "object",
+  "required": [
+    "bookingid",
+    "booking"
+  ],
+  "properties": {
+    "bookingid": {
+      "$ref": "definitions.json#/$defs/BookingId"
+    },
+    "booking": {
+      "$ref": "definitions.json#/$defs/Booking"
+    }
+  },
+  "additionalProperties": false
+}

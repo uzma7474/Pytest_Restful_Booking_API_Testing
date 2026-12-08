@@ -1,0 +1,24 @@
+booking_response_schema.json
+          │
+          │ $ref
+          ▼
+   definitions.json
+          │
+          ▼
+       Booking
+          │
+          ├── firstname
+          ├── lastname
+          ├── totalprice
+          ├── depositpaid
+          ├── bookingdates
+          │       │
+          │       └── BookingDates
+          │
+          └── additionalneeds
+
+
+
+================================================================================================
+Get-ChildItem schemas -Filter *.json |
+Select-Object Name          

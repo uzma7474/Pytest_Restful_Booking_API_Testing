@@ -1,0 +1,1 @@
+{"uuid": "a7eb0814-d016-45bd-ae76-aad8fdc79c89", "children": ["7f1d562b-8052-4077-9123-9e492d6cedbd"], "befores": [{"name": "create_booking", "status": "passed", "start": 1788693967623, "stop": 1788693968932}], "afters": [{"name": "create_booking::<lambda>", "start": 1788693969235}], "start": 1788693967623, "stop": 1788693969235}

@@ -1,0 +1,78 @@
+[32mINFO    [0m api_logger:api_logger.py:80 ========== API REQUEST ==========
+[32mINFO    [0m api_logger:api_logger.py:82 Method : POST
+[32mINFO    [0m api_logger:api_logger.py:84 URL    : https://restful-booker.herokuapp.com/booking
+[32mINFO    [0m api_logger:api_logger.py:88 Headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}
+[32mINFO    [0m api_logger:api_logger.py:94 Body   : {
+  "firstname": "Ryan",
+  "lastname": "May",
+  "totalprice": 599,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+[32mINFO    [0m api_logger:api_logger.py:105 ========== API RESPONSE ==========
+[32mINFO    [0m api_logger:api_logger.py:107 Status       : 200
+[32mINFO    [0m api_logger:api_logger.py:109 Response Time: 0.276 sec
+[32mINFO    [0m api_logger:api_logger.py:111 URL          : https://restful-booker.herokuapp.com/booking
+[32mINFO    [0m api_logger:api_logger.py:113 Headers      : {'Content-Length': '196', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:39:41 GMT', 'Etag': 'W/"c4-hf5+NvrT1ID4nwfMvrZUsnY8uUQ"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=zvfE50Jp1RSllElUc7xmWG9RthAJ1Y4NK9O1QvIJgmE%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694781"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=zvfE50Jp1RSllElUc7xmWG9RthAJ1Y4NK9O1QvIJgmE%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694781"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+[32mINFO    [0m api_logger:api_logger.py:121 Body         : {
+  "bookingid": 4683,
+  "booking": {
+    "firstname": "Ryan",
+    "lastname": "May",
+    "totalprice": 599,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-09-11",
+      "checkout": "2026-09-16"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
+[32mINFO    [0m api_logger:api_logger.py:127 ==================================
+[32mINFO    [0m api_logger:api_logger.py:80 ========== API REQUEST ==========
+[32mINFO    [0m api_logger:api_logger.py:82 Method : GET
+[32mINFO    [0m api_logger:api_logger.py:84 URL    : https://restful-booker.herokuapp.com/booking/4683
+[32mINFO    [0m api_logger:api_logger.py:88 Headers: {'Accept': 'application/json'}
+[32mINFO    [0m api_logger:api_logger.py:105 ========== API RESPONSE ==========
+[32mINFO    [0m api_logger:api_logger.py:107 Status       : 200
+[32mINFO    [0m api_logger:api_logger.py:109 Response Time: 0.224 sec
+[32mINFO    [0m api_logger:api_logger.py:111 URL          : https://restful-booker.herokuapp.com/booking/4683
+[32mINFO    [0m api_logger:api_logger.py:113 Headers      : {'Content-Length': '167', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:39:42 GMT', 'Etag': 'W/"a7-QbJxYpe13QS+JW8UYA3Y019q14c"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=jCHMrQYIYDwc0gB%2FPV1e2EpNogozB2ktdU53u5om1ig%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694782"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=jCHMrQYIYDwc0gB%2FPV1e2EpNogozB2ktdU53u5om1ig%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694782"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+[32mINFO    [0m api_logger:api_logger.py:121 Body         : {
+  "firstname": "Ryan",
+  "lastname": "May",
+  "totalprice": 599,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+[32mINFO    [0m api_logger:api_logger.py:127 ==================================
+[32mINFO    [0m api_logger:api_logger.py:80 ========== API REQUEST ==========
+[32mINFO    [0m api_logger:api_logger.py:82 Method : DELETE
+[32mINFO    [0m api_logger:api_logger.py:84 URL    : https://restful-booker.herokuapp.com/booking/4683
+[32mINFO    [0m api_logger:api_logger.py:88 Headers: {'Cookie': '***MASKED***'}
+[32mINFO    [0m api_logger:api_logger.py:105 ========== API RESPONSE ==========
+[32mINFO    [0m api_logger:api_logger.py:107 Status       : 201
+[32mINFO    [0m api_logger:api_logger.py:109 Response Time: 0.272 sec
+[32mINFO    [0m api_logger:api_logger.py:111 URL          : https://restful-booker.herokuapp.com/booking/4683
+[32mINFO    [0m api_logger:api_logger.py:113 Headers      : {'Content-Length': '7', 'Content-Type': 'text/plain; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:39:42 GMT', 'Etag': 'W/"7-rM9AyJuqT6iOan/xHh+AW+7K/T8"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=jCHMrQYIYDwc0gB%2FPV1e2EpNogozB2ktdU53u5om1ig%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694782"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=jCHMrQYIYDwc0gB%2FPV1e2EpNogozB2ktdU53u5om1ig%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694782"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+[32mINFO    [0m api_logger:api_logger.py:125 Body         : Created
+[32mINFO    [0m api_logger:api_logger.py:127 ==================================
+[32mINFO    [0m api_logger:api_logger.py:80 ========== API REQUEST ==========
+[32mINFO    [0m api_logger:api_logger.py:82 Method : GET
+[32mINFO    [0m api_logger:api_logger.py:84 URL    : https://restful-booker.herokuapp.com/booking/4683
+[32mINFO    [0m api_logger:api_logger.py:88 Headers: {'Accept': 'application/json'}
+[32mINFO    [0m api_logger:api_logger.py:105 ========== API RESPONSE ==========
+[32mINFO    [0m api_logger:api_logger.py:107 Status       : 404
+[32mINFO    [0m api_logger:api_logger.py:109 Response Time: 0.300 sec
+[32mINFO    [0m api_logger:api_logger.py:111 URL          : https://restful-booker.herokuapp.com/booking/4683
+[32mINFO    [0m api_logger:api_logger.py:113 Headers      : {'Content-Length': '9', 'Content-Type': 'text/plain; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:39:42 GMT', 'Etag': 'W/"9-0gXL1ngzMqISxa6S1zx3F4wtLyg"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=jCHMrQYIYDwc0gB%2FPV1e2EpNogozB2ktdU53u5om1ig%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694782"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=jCHMrQYIYDwc0gB%2FPV1e2EpNogozB2ktdU53u5om1ig%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694782"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+[32mINFO    [0m api_logger:api_logger.py:125 Body         : Not Found
+[32mINFO    [0m api_logger:api_logger.py:127 ==================================

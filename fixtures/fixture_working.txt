@@ -1,0 +1,48 @@
+                    Config
+                      │
+          ┌───────────┴───────────┐
+          ▼                       ▼
+      AuthAPI                 BookingAPI
+          │                       │
+          ▼                       │
+    auth_request                  │
+          │                       │
+          ▼                       │
+      auth_token  ◄───────────────┘
+                                  │
+                    ┌─────────────┼─────────────┐
+                    ▼             ▼             ▼
+             booking_payload  create_booking  existing_booking
+                                  │
+                                  ▼
+                              booking_id
+                                  │
+                         ┌────────┴────────┐
+                         ▼                 ▼
+                  update payload      PATCH payload
+
+
+
+#====================================================================================
+
+
+
+Test creates booking
+       │
+       ▼
+Test runs
+       │
+       ├── Test deletes booking
+       │        │
+       │        ▼
+       │      GET → 404
+       │        │
+       │        └── Cleanup does nothing
+       │
+       └── Test does NOT delete booking
+                │
+                ▼
+             GET → 200
+                │
+                ▼
+          Cleanup deletes

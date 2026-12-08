@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://restful-booker.herokuapp.com/schemas/booking_list_schema.json",
+
+  "title": "Booking List Response",
+
+  "type": "array",
+
+  "items": {
+    "$ref": "definitions.json#/$defs/BookingIdObject"
+  }
+}

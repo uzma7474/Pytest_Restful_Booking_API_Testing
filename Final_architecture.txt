@@ -1,0 +1,253 @@
+
+#==============================================================================================================================
+#           Final Project architecture
+#==============================================================================================================================
+
+
+restful-booker-pytest/
+│
+├── config/
+│   ├── __init__.py
+│   ├── config.py
+│   └── environments.yaml
+│
+├── data/
+│   ├── __init__.py
+│   ├── booking_data.py
+│   ├── auth_data.py
+│   └── test_data.json
+│
+├── schemas/
+│   ├── __init__.py
+│   ├── definitions.json
+│   ├── auth_schema.json
+│   ├── create_booking_schema.json
+│   ├── booking_response_schema.json
+│   └── booking_list_schema.json
+│
+├── models/
+│   ├── __init__.py
+│   ├── auth_model.py
+│   ├── booking_model.py
+│   └── booking_dates_model.py
+│
+├── api/
+│   ├── __init__.py
+│   ├── base_api.py
+│   ├── auth_api.py
+│   └── booking_api.py
+│
+├── assertions/
+│   ├── __init__.py
+│   ├── common_assertions.py
+│   ├── auth_assertions.py
+│   └── booking_assertions.py
+│
+├── utils/
+│   ├── __init__.py
+│   ├── logger.py
+│   ├── config_reader.py
+│   ├── json_reader.py
+│   ├── schema_validator.py
+│   ├── data_generator.py
+│   └── api_logger.py
+│
+├── fixtures/
+│   ├── __init__.py
+│   ├── api_fixtures.py
+│   ├── auth_fixtures.py
+│   └── booking_fixtures.py
+│
+├── tests/
+│   ├── auth/
+│   │   ├── test_auth_positive.py
+│   │   └── test_auth_negative.py
+│   │
+│   └── booking/
+│       ├── test_create_booking.py
+│       ├── test_get_booking.py
+│       ├── test_get_booking_ids.py
+│       ├── test_update_booking.py
+│       ├── test_partial_update_booking.py
+│       └── test_delete_booking.py
+│
+├── logs/
+├── reports/
+│
+├── conftest.py
+├── pytest.ini
+├── requirements.txt
+└── README.md
+
+
+
+
+
+
+
+
+
+
+
+#==============================================================================================================================
+#==============================================================================================================================
+
+restful-booker-pytest/
+│
+├── config/
+│   ├── __init__.py
+│   ├── config.py
+│   └── environments.yaml
+│
+├── data/
+│   ├── __init__.py
+│   ├── booking_data.py
+│   ├── auth_data.py
+│   └── test_data.json
+│
+├── schemas/
+│   ├── __init__.py
+│   ├── auth_schema.json
+│   ├── create_booking_schema.json
+│   ├── booking_response_schema.json
+│   └── booking_list_schema.json
+│
+├── models/
+│   ├── __init__.py
+│   ├── auth_model.py
+│   ├── booking_model.py
+│   └── booking_dates_model.py
+│
+├── api/
+│   ├── __init__.py
+│   ├── base_api.py
+│   ├── auth_api.py
+│   └── booking_api.py
+│
+├── assertions/
+│   ├── __init__.py
+│   ├── common_assertions.py
+│   ├── auth_assertions.py
+│   └── booking_assertions.py
+│
+├── utils/
+│   ├── __init__.py
+│   ├── logger.py
+│   ├── config_reader.py
+│   ├── json_reader.py
+│   ├── schema_validator.py
+│   ├── data_generator.py
+│   └── api_logger.py
+│
+├── tests/
+│   ├── __init__.py
+│   │
+│   ├── auth/
+│   │   ├── test_auth_positive.py
+│   │   └── test_auth_negative.py
+│   │
+│   ├── booking/
+│   │   ├── test_create_booking.py
+│   │   ├── test_get_booking.py
+│   │   ├── test_get_booking_ids.py
+│   │   ├── test_update_booking.py
+│   │   ├── test_partial_update_booking.py
+│   │   └── test_delete_booking.py
+│   │
+│   └── e2e/
+│       └── test_booking_lifecycle.py
+│
+├── fixtures/
+│   ├── __init__.py
+│   ├── api_fixtures.py
+│   ├── auth_fixtures.py
+│   └── booking_fixtures.py
+│
+├── reports/
+│
+├── logs/
+│
+├── .env
+├── .env.example
+├── .gitignore
+├── conftest.py
+├── pytest.ini
+├── requirements.txt
+└── README.md
+
+
+#=============================================================================================
+
+                    PYTEST
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+       Fixtures                  Test Data
+          │                         │
+          ▼                         ▼
+      API Clients              Faker / JSON
+          │
+          ▼
+       BaseAPI
+          │
+    ┌─────┴─────┐
+    │           │
+ AuthAPI    BookingAPI
+    │           │
+    └─────┬─────┘
+          │
+          ▼
+     RESTful Booker
+          │
+          ▼
+    Response Object
+          │
+    ┌─────┴─────────┐
+    │               │
+Assertions       Schema
+    │               │
+    └───────┬───────┘
+            ▼
+         Reports
+       ┌────┴────┐
+       │         │
+    HTML       Allure
+
+
+
+#===========================================================================================
+
+pytest -m smoke
+
+#============================================================================================
+
+pytest -m booking
+
+#============================================================================================
+
+pytest -m auth
+
+#============================================================================================
+
+pytest -m e2e
+
+#============================================================================================
+
+pytest tests/booking/test_create_booking.py
+
+#============================================================================================
+
+pytest tests/booking/test_create_booking.py::test_create_booking
+
+#============================================================================================
+# HTML Report
+
+#  pytest --html=reports/report.html --self-contained-html
+#============================================================================================
+
+#============================================================================================
+#   Allure report
+#
+#   pytest --alluredir=allure-results
+#   allure serve allure-results
+#============================================================================================

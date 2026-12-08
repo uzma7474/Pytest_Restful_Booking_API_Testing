@@ -1,0 +1,2 @@
+2026-09-06 17:09:33 | INFO | api.base_api_Not_using | API Request | Method=POST | URL=https://restful-booker.herokuapp.com/auth
+2026-09-06 17:09:34 | INFO | api.base_api_Not_using | API Response | Status=200 | URL=https://restful-booker.herokuapp.com/auth

@@ -1,0 +1,2 @@
+[32mINFO    [0m api.base_api_Not_using:base_api_Not_using.py:47 API Request | Method=POST | URL=https://restful-booker.herokuapp.com/auth
+[32mINFO    [0m api.base_api_Not_using:base_api_Not_using.py:51 API Response | Status=200 | URL=https://restful-booker.herokuapp.com/auth

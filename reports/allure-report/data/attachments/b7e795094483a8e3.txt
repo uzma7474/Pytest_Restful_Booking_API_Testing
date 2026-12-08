@@ -1,0 +1,69 @@
+2026-09-06 16:56:48 | INFO | api.base_api_Not_using | API Request | Method=POST | URL=https://restful-booker.herokuapp.com/auth
+2026-09-06 16:56:49 | INFO | api.base_api_Not_using | API Response | Status=200 | URL=https://restful-booker.herokuapp.com/auth
+2026-09-06 16:56:49 | INFO | api_logger | ========== API REQUEST ==========
+2026-09-06 16:56:49 | INFO | api_logger | Method : POST
+2026-09-06 16:56:49 | INFO | api_logger | URL    : https://restful-booker.herokuapp.com/booking
+2026-09-06 16:56:49 | INFO | api_logger | Headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}
+2026-09-06 16:56:49 | INFO | api_logger | Body   : {
+  "firstname": "Adam",
+  "lastname": "Wilson",
+  "totalprice": 430,
+  "depositpaid": false,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+2026-09-06 16:56:49 | INFO | api_logger | ========== API RESPONSE ==========
+2026-09-06 16:56:49 | INFO | api_logger | Status       : 200
+2026-09-06 16:56:49 | INFO | api_logger | Response Time: 0.305 sec
+2026-09-06 16:56:49 | INFO | api_logger | URL          : https://restful-booker.herokuapp.com/booking
+2026-09-06 16:56:49 | INFO | api_logger | Headers      : {'Content-Length': '200', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:26:49 GMT', 'Etag': 'W/"c8-GceDT1OdkWYoirMiOZnof6TSl/E"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=%2FHs%2F8fFuCQ4DI7V%2F1lucS%2FpnKZEgkqxPsEzCGsfSpNo%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694009"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=%2FHs%2F8fFuCQ4DI7V%2F1lucS%2FpnKZEgkqxPsEzCGsfSpNo%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694009"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+2026-09-06 16:56:49 | INFO | api_logger | Body         : {
+  "bookingid": 3219,
+  "booking": {
+    "firstname": "Adam",
+    "lastname": "Wilson",
+    "totalprice": 430,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2026-09-11",
+      "checkout": "2026-09-16"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
+2026-09-06 16:56:49 | INFO | api_logger | ==================================
+2026-09-06 16:56:49 | INFO | api_logger | ========== API REQUEST ==========
+2026-09-06 16:56:49 | INFO | api_logger | Method : PUT
+2026-09-06 16:56:49 | INFO | api_logger | URL    : https://restful-booker.herokuapp.com/booking/3219
+2026-09-06 16:56:49 | INFO | api_logger | Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'Cookie': '***MASKED***'}
+2026-09-06 16:56:49 | INFO | api_logger | Body   : {
+  "firstname": "Tracy",
+  "lastname": "Nunez",
+  "totalprice": 762,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+2026-09-06 16:56:49 | INFO | api_logger | ========== API RESPONSE ==========
+2026-09-06 16:56:49 | INFO | api_logger | Status       : 200
+2026-09-06 16:56:49 | INFO | api_logger | Response Time: 0.211 sec
+2026-09-06 16:56:49 | INFO | api_logger | URL          : https://restful-booker.herokuapp.com/booking/3219
+2026-09-06 16:56:49 | INFO | api_logger | Headers      : {'Content-Length': '170', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:26:49 GMT', 'Etag': 'W/"aa-SA5UXskvKr4kwEe6yJ3/tL4r3iE"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=%2FHs%2F8fFuCQ4DI7V%2F1lucS%2FpnKZEgkqxPsEzCGsfSpNo%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694009"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=%2FHs%2F8fFuCQ4DI7V%2F1lucS%2FpnKZEgkqxPsEzCGsfSpNo%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694009"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+2026-09-06 16:56:49 | INFO | api_logger | Body         : {
+  "firstname": "Tracy",
+  "lastname": "Nunez",
+  "totalprice": 762,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+2026-09-06 16:56:49 | INFO | api_logger | ==================================

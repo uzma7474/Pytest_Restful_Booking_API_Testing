@@ -1,0 +1,120 @@
+{
+  "booking": {
+    "valid": {
+      "firstname": "Jim",
+      "lastname": "Brown",
+      "totalprice": 111,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2026-09-10",
+        "checkout": "2026-09-15"
+      },
+      "additionalneeds": "Breakfast"
+    },
+
+    "without_additionalneeds": {
+      "firstname": "Jim",
+      "lastname": "Brown",
+      "totalprice": 111,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2026-09-10",
+        "checkout": "2026-09-15"
+      }
+    },
+
+    "deposit_paid": {
+      "firstname": "Alice",
+      "lastname": "Smith",
+      "totalprice": 250,
+      "depositpaid": true,
+      "bookingdates": {
+        "checkin": "2026-09-20",
+        "checkout": "2026-09-25"
+      },
+      "additionalneeds": "Breakfast"
+    },
+
+    "deposit_not_paid": {
+      "firstname": "John",
+      "lastname": "Doe",
+      "totalprice": 300,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2026-09-20",
+        "checkout": "2026-09-25"
+      },
+      "additionalneeds": "Lunch"
+    },
+
+    "update": {
+      "firstname": "James",
+      "lastname": "Wilson",
+      "totalprice": 500,
+      "depositpaid": false,
+      "bookingdates": {
+        "checkin": "2026-10-01",
+        "checkout": "2026-10-10"
+      },
+      "additionalneeds": "Lunch"
+    },
+
+    "partial_update_firstname": {
+      "firstname": "UpdatedName"
+    },
+
+    "partial_update_lastname": {
+      "lastname": "UpdatedLastName"
+    },
+
+    "partial_update_price": {
+      "totalprice": 999
+    }
+  },
+
+  "authentication": {
+    "invalid_username": {
+      "username": "invalid_user",
+      "password": "password123"
+    },
+
+    "invalid_password": {
+      "username": "admin",
+      "password": "invalid_password"
+    },
+
+    "invalid_credentials": {
+      "username": "invalid_user",
+      "password": "invalid_password"
+    },
+
+    "empty_username": {
+      "username": "",
+      "password": "password123"
+    },
+
+    "empty_password": {
+      "username": "admin",
+      "password": ""
+    },
+
+    "empty_credentials": {
+      "username": "",
+      "password": ""
+    }
+  },
+
+  "booking_ids": {
+    "existing": 1,
+    "non_existing": 999999,
+    "invalid_string": "abc",
+    "negative": -1
+  },
+
+  "filters": {
+    "firstname": "Jim",
+    "lastname": "Brown",
+    "checkin": "2026-09-01",
+    "checkout": "2026-09-30"
+  }
+}

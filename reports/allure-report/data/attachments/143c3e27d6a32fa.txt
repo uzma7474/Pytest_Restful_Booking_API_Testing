@@ -1,0 +1,35 @@
+2026-09-06 16:56:51 | INFO | api_logger | ========== API REQUEST ==========
+2026-09-06 16:56:51 | INFO | api_logger | Method : POST
+2026-09-06 16:56:51 | INFO | api_logger | URL    : https://restful-booker.herokuapp.com/booking
+2026-09-06 16:56:51 | INFO | api_logger | Headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}
+2026-09-06 16:56:51 | INFO | api_logger | Body   : {
+  "firstname": "Jim",
+  "lastname": "Brown",
+  "totalprice": 111,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-09-10",
+    "checkout": "2026-09-15"
+  },
+  "additionalneeds": "Breakfast"
+}
+2026-09-06 16:56:52 | INFO | api_logger | ========== API RESPONSE ==========
+2026-09-06 16:56:52 | INFO | api_logger | Status       : 200
+2026-09-06 16:56:52 | INFO | api_logger | Response Time: 0.290 sec
+2026-09-06 16:56:52 | INFO | api_logger | URL          : https://restful-booker.herokuapp.com/booking
+2026-09-06 16:56:52 | INFO | api_logger | Headers      : {'Content-Length': '197', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:26:52 GMT', 'Etag': 'W/"c5-NTWKlsFtwf/glsPHk1Ren7xaQYM"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=%2BJD%2FfZ7YuFqbEj2p2DjI5LpfGILFqPLtRryjgUc%2FZ%2Fw%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694012"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=%2BJD%2FfZ7YuFqbEj2p2DjI5LpfGILFqPLtRryjgUc%2FZ%2Fw%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694012"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+2026-09-06 16:56:52 | INFO | api_logger | Body         : {
+  "bookingid": 3241,
+  "booking": {
+    "firstname": "Jim",
+    "lastname": "Brown",
+    "totalprice": 111,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-09-10",
+      "checkout": "2026-09-15"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
+2026-09-06 16:56:52 | INFO | api_logger | ==================================

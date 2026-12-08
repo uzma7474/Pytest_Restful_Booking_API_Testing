@@ -1,0 +1,21 @@
+ENVIRONMENT=qa
+       │
+       ▼
+config.py
+       │
+       ▼
+environments.yaml
+       │
+       ▼
+environments:
+    qa:
+       base_url
+       username
+       password
+       timeout
+       │
+       ▼
+Config.get_base_url()
+       │
+       ▼
+https://restful-booker.herokuapp.com

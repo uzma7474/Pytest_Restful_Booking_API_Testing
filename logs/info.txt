@@ -1,0 +1,44 @@
+mportant
+
+Generated reports should normally not be committed to Git.
+
+Only the .gitkeep file is maintained in source control.
+
+
+---
+
+# 4. `logs/README.md`
+
+```markdown
+# Logs
+
+This directory contains framework and API execution logs.
+
+The framework logger writes logs to:
+
+```text
+logs/framework.log
+Log Levels
+
+The supported log levels are:
+
+DEBUG
+INFO
+WARNING
+ERROR
+CRITICAL
+
+Default:
+
+INFO
+Change Log Level
+
+PowerShell:
+
+$env:LOG_LEVEL="DEBUG"
+pytest -v
+
+Windows CMD:
+
+set LOG_LEVEL=DEBUG
+pytest -v

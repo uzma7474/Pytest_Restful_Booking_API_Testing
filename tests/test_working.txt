@@ -1,0 +1,81 @@
+POST /auth
+     │
+     ▼
+Generate Token
+     │
+     ▼
+POST /booking
+     │
+     ▼
+bookingId
+     │
+     ▼
+GET /booking/{id}
+     │
+     ▼
+PUT /booking/{id}
+     │
+     ▼
+GET /booking/{id}
+     │
+     ▼
+PATCH /booking/{id}
+     │
+     ▼
+GET /booking/{id}
+     │
+     ▼
+DELETE /booking/{id}
+     │
+     ▼
+GET /booking/{id}
+     │
+     ▼
+404 Not Found
+
+
+
+--------------------------------------------------------------------------------------
+
+                 API Response
+                      │
+          ┌───────────┴───────────┐
+          │                       │
+          ▼                       ▼
+    Assertions                JSON Schema
+          │                       │
+          ▼                       ▼
+     Business/API             Contract
+       behavior                structure
+
+
+------------------------------------------------------------------------------------------
+
+
+                     TEST
+                      │
+                      ▼
+                 Assertions
+                      │
+         ┌────────────┼────────────┐
+         ▼            ▼            ▼
+       Common        Auth        Booking
+         │            │            │
+         └────────────┼────────────┘
+                      │
+                      ▼
+                   API Layer
+                      │
+             ┌────────┴────────┐
+             ▼                 ▼
+          AuthAPI          BookingAPI
+             │                 │
+             └────────┬────────┘
+                      ▼
+                   BaseAPI
+                      │
+                      ▼
+              requests.Session
+                      │
+                      ▼
+             Restful Booker API

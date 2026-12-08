@@ -1,0 +1,19 @@
+environments:
+
+  qa:
+    base_url: "https://restful-booker.herokuapp.com"
+    auth_username: "admin"
+    auth_password: "password123"
+    timeout: 30
+
+  staging:
+    base_url: "https://restful-booker.herokuapp.com"
+    auth_username: "admin"
+    auth_password: "password123"
+    timeout: 30
+
+  dev:
+    base_url: "https://restful-booker.herokuapp.com"
+    auth_username: "admin"
+    auth_password: "password123"
+    timeout: 30

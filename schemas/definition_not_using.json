@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://restful-booker.herokuapp.com/schemas/definitions.json",
+  "title": "Restful Booker Common Definitions",
+
+  "$defs": {
+
+    "BookingDates": {
+      "type": "object",
+      "required": [
+        "checkin",
+        "checkout"
+      ],
+      "properties": {
+        "checkin": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "checkout": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "additionalProperties": false
+    },
+
+    "Booking": {
+      "type": "object",
+      "required": [
+        "firstname",
+        "lastname",
+        "totalprice",
+        "depositpaid",
+        "bookingdates"
+      ],
+      "properties": {
+        "firstname": {
+          "type": "string",
+          "minLength": 1
+        },
+
+        "lastname": {
+          "type": "string",
+          "minLength": 1
+        },
+
+        "totalprice": {
+          "type": "integer",
+          "minimum": 0
+        },
+
+        "depositpaid": {
+          "type": "boolean"
+        },
+
+        "bookingdates": {
+          "$ref": "#/$defs/BookingDates"
+        },
+
+        "additionalneeds": {
+          "type": "string"
+        }
+      },
+
+      "additionalProperties": false
+    },
+
+    "BookingId": {
+      "type": "integer",
+      "minimum": 1
+    },
+
+    "BookingIdObject": {
+      "type": "object",
+      "required": [
+        "bookingid"
+      ],
+      "properties": {
+        "bookingid": {
+          "$ref": "#/$defs/BookingId"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

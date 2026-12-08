@@ -1,0 +1,67 @@
+[32mINFO    [0m api_logger:api_logger.py:80 ========== API REQUEST ==========
+[32mINFO    [0m api_logger:api_logger.py:82 Method : POST
+[32mINFO    [0m api_logger:api_logger.py:84 URL    : https://restful-booker.herokuapp.com/booking
+[32mINFO    [0m api_logger:api_logger.py:88 Headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}
+[32mINFO    [0m api_logger:api_logger.py:94 Body   : {
+  "firstname": "Shelby",
+  "lastname": "Robinson",
+  "totalprice": 74,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+[32mINFO    [0m api_logger:api_logger.py:105 ========== API RESPONSE ==========
+[32mINFO    [0m api_logger:api_logger.py:107 Status       : 200
+[32mINFO    [0m api_logger:api_logger.py:109 Response Time: 0.264 sec
+[32mINFO    [0m api_logger:api_logger.py:111 URL          : https://restful-booker.herokuapp.com/booking
+[32mINFO    [0m api_logger:api_logger.py:113 Headers      : {'Content-Length': '202', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:26:55 GMT', 'Etag': 'W/"ca-eXFx5RZBJcgO4+O4xOg9iXy6I+o"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=i9VAvS%2B74oQcrQWjLN15oXPdXbNdMNLJgPyHTPTalhc%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694015"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=i9VAvS%2B74oQcrQWjLN15oXPdXbNdMNLJgPyHTPTalhc%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694015"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+[32mINFO    [0m api_logger:api_logger.py:121 Body         : {
+  "bookingid": 3281,
+  "booking": {
+    "firstname": "Shelby",
+    "lastname": "Robinson",
+    "totalprice": 74,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-09-11",
+      "checkout": "2026-09-16"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
+[32mINFO    [0m api_logger:api_logger.py:127 ==================================
+[32mINFO    [0m api_logger:api_logger.py:80 ========== API REQUEST ==========
+[32mINFO    [0m api_logger:api_logger.py:82 Method : PUT
+[32mINFO    [0m api_logger:api_logger.py:84 URL    : https://restful-booker.herokuapp.com/booking/3281
+[32mINFO    [0m api_logger:api_logger.py:88 Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'Cookie': '***MASKED***'}
+[32mINFO    [0m api_logger:api_logger.py:94 Body   : {
+  "firstname": "Bianca",
+  "lastname": "Bryant",
+  "totalprice": 908,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+[32mINFO    [0m api_logger:api_logger.py:105 ========== API RESPONSE ==========
+[32mINFO    [0m api_logger:api_logger.py:107 Status       : 200
+[32mINFO    [0m api_logger:api_logger.py:109 Response Time: 0.292 sec
+[32mINFO    [0m api_logger:api_logger.py:111 URL          : https://restful-booker.herokuapp.com/booking/3281
+[32mINFO    [0m api_logger:api_logger.py:113 Headers      : {'Content-Length': '172', 'Content-Type': 'application/json; charset=utf-8', 'Date': 'Sun, 06 Sep 2026 11:26:56 GMT', 'Etag': 'W/"ac-j1UcxyukhC9ZkL8lTEEFK1EnApk"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=ntJgaCr%2BCMqS%2FdNaOkbMd0xVjW8v2J%2BiUkK0JQHFNrs%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1788694016"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=ntJgaCr%2BCMqS%2FdNaOkbMd0xVjW8v2J%2BiUkK0JQHFNrs%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1788694016"', 'Server': 'Heroku', 'Via': '1.1 heroku-router', 'X-Powered-By': 'Express'}
+[32mINFO    [0m api_logger:api_logger.py:121 Body         : {
+  "firstname": "Bianca",
+  "lastname": "Bryant",
+  "totalprice": 908,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2026-09-11",
+    "checkout": "2026-09-16"
+  },
+  "additionalneeds": "Breakfast"
+}
+[32mINFO    [0m api_logger:api_logger.py:127 ==================================

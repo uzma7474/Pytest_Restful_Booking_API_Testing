@@ -1,0 +1,12 @@
+pytest
+requests
+pytest-html
+allure-pytest
+python-dotenv
+pydantic
+jsonschema
+faker
+PyYAML
+
+
+# pip install -r requirements.txt

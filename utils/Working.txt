@@ -1,0 +1,83 @@
+Usage
+from utils.logger import Logger
+
+logger = Logger.get_logger(__name__)
+
+logger.info("Starting API test")
+logger.warning("Booking ID is missing")
+logger.error("API request failed")
+
+#========================================================================================================================
+
+from utils.config_reader import ConfigReader
+
+reader = ConfigReader()
+
+qa_config = reader.get_environment("qa")
+
+print(qa_config["base_url"])
+
+Or:
+
+base_url = reader.get(
+    environment="qa",
+    key="base_url"
+)
+
+
+#==========================================================================================================================
+
+from utils.json_reader import JsonReader
+
+data = JsonReader.read_json(
+    "test_data.json"
+)
+
+payload = data["booking"]["valid"]
+
+Or:
+
+firstname = JsonReader.get_value(
+    "test_data.json",
+    "booking.valid.firstname"
+)
+
+print(firstname)
+
+
+#==========================================================================================================================
+#  pip install jsonschema referencing
+#==========================================================================================================================
+utils/schema_validator.py
+
+This is the important part for the schema architecture we created.
+
+It supports the shared:
+
+schemas/definitions.json
+
+referenced by:
+
+create_booking_schema.json
+booking_response_schema.json
+booking_list_schema.json
+
+#===================================================================================================
+
+
+from utils.data_generator import DataGenerator
+
+
+booking = DataGenerator.generate_booking()
+
+print(booking)
+
+Or:
+
+payload = DataGenerator.generate_booking_dict()
+
+response = booking_api.create_booking(
+    payload
+)
+
+#=========================================================================================================
